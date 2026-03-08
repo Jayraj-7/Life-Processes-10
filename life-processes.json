@@ -1,0 +1,1095 @@
+{
+  "id": "life-processes",
+  "chapter": "Life Processes",
+  "class": "Class 10",
+  "subject": "Biology",
+  "icon": "🧬",
+  "description": "Explore the fundamental processes that keep all living organisms alive — from nutrition and respiration to transport and excretion.",
+  "totalConcepts": 20,
+  "landmarks": [
+    {
+      "id": 1,
+      "name": "Introduction to Life Processes",
+      "icon": "🌱",
+      "color": "#ff9966",
+      "description": "What is life? What maintenance functions keep organisms alive?",
+      "concepts": [1, 2]
+    },
+    {
+      "id": 2,
+      "name": "Nutrition",
+      "icon": "🍃",
+      "color": "#6ec6ff",
+      "description": "How organisms obtain energy — autotrophic and heterotrophic nutrition.",
+      "concepts": [3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": 3,
+      "name": "Respiration",
+      "icon": "💨",
+      "color": "#c47fff",
+      "description": "How cells release energy from food — aerobic and anaerobic.",
+      "concepts": [9, 10, 11, 12]
+    },
+    {
+      "id": 4,
+      "name": "Transportation",
+      "icon": "🫀",
+      "color": "#ffd166",
+      "description": "Blood, heart, vessels, xylem and phloem — moving materials around.",
+      "concepts": [13, 14, 15, 16]
+    },
+    {
+      "id": 5,
+      "name": "Excretion",
+      "icon": "🧫",
+      "color": "#7fff6e",
+      "description": "Removing harmful waste products from the body.",
+      "concepts": [17, 18, 19, 20]
+    }
+  ],
+  "concepts": [
+    {
+      "id": 1,
+      "landmark": 1,
+      "title": "What Is Life?",
+      "subtitle": "The molecular definition of living organisms",
+      "difficulty": 1,
+      "estimatedMinutes": 4,
+      "tags": ["basics", "introduction", "molecular"],
+      "keywords": ["life", "living", "molecular movement", "virus", "organized"],
+      "content": "How do we know something is alive? We might say it moves, breathes, or grows — but these criteria alone fall short. A sleeping dog is alive. A plant with coloured leaves is alive. The real indicator of life operates at a microscopic level.\n\nLiving organisms are **well-organised structures**. Because the environment constantly degrades this order, organisms must continuously repair and maintain their structures — and this requires **molecular movement**.\n\nViruses are controversial because they show **no molecular movement** until they infect a cell — hence the debate over whether they are truly alive.",
+      "highlights": [
+        {
+          "type": "important",
+          "label": "Key Idea",
+          "text": "Molecular movement is the defining criterion for life — not visible movement, breathing, or growth. This is the most precise scientific definition."
+        },
+        {
+          "type": "tip",
+          "label": "Exam Tip",
+          "text": "Molecular movement is often the correct answer in 1-mark MCQs asking 'which best defines a living organism?'"
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q1_1",
+          "question": "Which of the following is the best indicator of life at the molecular level?",
+          "options": ["Visible movement", "Breathing", "Molecular movement", "Growth"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Molecular movement is considered the true indicator of life even at the cellular level. Visible movement, breathing, and growth are consequences, not the root definition."
+        },
+        {
+          "id": "q1_2",
+          "question": "Why are viruses considered controversial as living organisms?",
+          "options": ["They are too small to be seen", "They show no molecular movement outside host cells", "They don't have cells", "They don't reproduce at all"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "Viruses show molecular movement only when they infect a host cell, making their classification as living organisms scientifically controversial."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "landmark": 1,
+      "title": "What Are Life Processes?",
+      "subtitle": "Essential maintenance functions for survival",
+      "difficulty": 1,
+      "estimatedMinutes": 4,
+      "tags": ["basics", "introduction", "overview"],
+      "keywords": ["life processes", "nutrition", "respiration", "transportation", "excretion", "maintenance"],
+      "content": "Even when you're sitting still or sleeping, your body is working non-stop. These background maintenance activities are called **life processes**.\n\nAll organisms need energy from outside themselves. The major life processes are:\n\n- **Nutrition** — obtaining energy from outside\n- **Respiration** — releasing energy from food within cells\n- **Transportation** — moving materials within the body\n- **Excretion** — removing harmful waste products\n\nAll life processes require **energy**, which must come from an outside source (food). Without these processes running continuously, the organised structure of the organism breaks down irreversibly.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Definition",
+          "text": "Life Processes = All maintenance functions that prevent breakdown of the living organism's ordered molecular structure."
+        },
+        {
+          "type": "tip",
+          "label": "Remember",
+          "text": "Locomotion (movement) is NOT a life process — a non-moving plant is still alive. But nutrition, respiration, transport, and excretion are universally essential."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q2_1",
+          "question": "Which of the following is NOT considered an essential life process?",
+          "options": ["Nutrition", "Respiration", "Locomotion", "Excretion"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Locomotion (physical movement) is not essential for life — plants don't move yet are very much alive. Nutrition, respiration, and excretion are universally essential to all living organisms."
+        },
+        {
+          "id": "q2_2",
+          "question": "Why is diffusion alone insufficient to meet the oxygen requirements of multicellular organisms?",
+          "options": ["Diffusion is too fast", "Not all cells are in direct contact with the environment", "Oxygen is insoluble in cells", "Cells do not need oxygen"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "In multicellular organisms, inner cells cannot directly access environmental oxygen. This is why specialised transport systems (like blood and haemoglobin) evolved."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "landmark": 2,
+      "title": "Types of Nutrition",
+      "subtitle": "Autotrophic vs heterotrophic modes of obtaining food",
+      "difficulty": 1,
+      "estimatedMinutes": 5,
+      "tags": ["nutrition", "autotroph", "heterotroph"],
+      "keywords": ["autotrophic", "heterotrophic", "saprotrophic", "parasitic", "photosynthesis", "fungi", "cuscuta"],
+      "content": "All organisms need energy and raw materials, but they obtain them in fundamentally different ways.\n\n**Autotrophs** — green plants and some bacteria. They use sunlight and simple inorganic raw materials (CO₂ and water) to synthesise food.\n\n**Heterotrophs** — animals, fungi, and parasites. They depend (directly or indirectly) on autotrophs for organic nutrition.\n\nWithin heterotrophic nutrition there are further subdivisions: **Saprotrophic** organisms like fungi secrete digestive enzymes outside their body and absorb the broken-down molecules. **Parasites** like cuscuta (a plant) and tapeworms derive nutrition from a living host without immediately killing it.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Two Modes of Nutrition",
+          "text": "AUTOTROPHIC: CO₂ + H₂O + Sunlight + Chlorophyll → Glucose + O₂\nHETEROTROPHIC: Obtain energy by consuming complex organic matter made by autotrophs."
+        },
+        {
+          "type": "example",
+          "label": "Examples",
+          "text": "Fungi (bread mould) = saprotrophic. Cuscuta, tapeworm = parasitic. Amoeba, humans = holozoic (ingestion then digestion)."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q3_1",
+          "question": "Organisms that synthesise their own food using sunlight are called:",
+          "options": ["Heterotrophs", "Autotrophs", "Parasites", "Saprotrophs"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "Autotrophs (from Greek 'auto' = self, 'trophos' = feeder) synthesise food using sunlight through photosynthesis. They include green plants and some bacteria."
+        },
+        {
+          "id": "q3_2",
+          "question": "Which organisms break food OUTSIDE their body before absorbing it?",
+          "options": ["Amoeba", "Fungi", "Green plants", "Humans"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "Fungi like bread mould are saprotrophic — they secrete extracellular digestive enzymes to break down food outside, then absorb the simpler molecules."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "landmark": 2,
+      "title": "Photosynthesis",
+      "subtitle": "How plants make food using sunlight, water and CO₂",
+      "difficulty": 2,
+      "estimatedMinutes": 8,
+      "tags": ["nutrition", "photosynthesis", "plants", "exam-important"],
+      "keywords": ["photosynthesis", "chlorophyll", "chloroplast", "stomata", "guard cells", "glucose", "starch", "CO2", "oxygen"],
+      "content": "Photosynthesis is the process by which green plants convert light energy into chemical energy stored in glucose.\n\nThree key events occur:\n1. **Absorption of light energy** by chlorophyll pigment\n2. **Conversion of light → chemical energy** + splitting of water molecules into H₂ and O₂\n3. **Reduction of CO₂** into carbohydrates (glucose)\n\nChlorophyll is found inside **chloroplasts** in plant cells. Only green parts of a leaf produce starch, because only they contain chlorophyll.\n\nUnused carbohydrates are stored as **starch** in plants. In humans, excess energy is stored as **glycogen** — a notable parallel.\n\n**Stomata** — tiny pores on leaves (mainly on the lower surface) that allow CO₂ in and O₂ out. Guard cells control their opening and closing based on water pressure (turgor).",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Photosynthesis Equation",
+          "text": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O\n(In presence of Chlorophyll + Sunlight)"
+        },
+        {
+          "type": "important",
+          "label": "Remember",
+          "text": "Chlorophyll absorbs light but is found INSIDE chloroplasts. Chloroplasts are only in green parts of plants — this is why variegated (partly non-green) leaves only show starch in green regions."
+        },
+        {
+          "type": "tip",
+          "label": "Exam Tip",
+          "text": "The equation for photosynthesis is extremely high-yield. Learn both reactants and products. Note that water appears on BOTH sides of the equation."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q4_1",
+          "question": "Which raw materials are required for photosynthesis?",
+          "options": ["O₂ and H₂O", "CO₂ and H₂O", "CO₂ and N₂", "Glucose and H₂O"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "Photosynthesis requires CO₂ and H₂O as raw materials, along with sunlight as energy source and chlorophyll as the light-absorbing pigment."
+        },
+        {
+          "id": "q4_2",
+          "question": "The opening and closing of stomata is controlled by:",
+          "options": ["Xylem cells", "Chloroplasts", "Guard cells", "Root hair cells"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Guard cells are specialised kidney-shaped cells flanking each stoma. They swell (open stomata) when water flows in and shrink (close stomata) when water flows out."
+        },
+        {
+          "id": "q4_3",
+          "question": "Carbohydrates are stored as which substance in plants?",
+          "options": ["Glycogen", "Glucose", "Starch", "Cellulose"],
+          "correct": 2,
+          "difficulty": 2,
+          "explanation": "Excess glucose produced in photosynthesis is converted to STARCH for storage in plants. In animals, the equivalent storage form is glycogen."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "landmark": 2,
+      "title": "Nutrition in Amoeba",
+      "subtitle": "How single-celled organisms capture and digest food",
+      "difficulty": 1,
+      "estimatedMinutes": 4,
+      "tags": ["nutrition", "unicellular", "amoeba"],
+      "keywords": ["amoeba", "pseudopodia", "food vacuole", "paramoecium", "cilia", "unicellular"],
+      "content": "Amoeba is a unicellular organism that takes in food using **pseudopodia** — temporary finger-like extensions of the cell surface (literally meaning 'false feet').\n\nThe process works like this:\n1. Pseudopodia extend and surround a food particle\n2. A **food vacuole** forms around the engulfed particle\n3. Digestive enzymes break complex food into simpler molecules inside the vacuole\n4. Simpler molecules diffuse into the cytoplasm for energy\n5. Undigested waste is expelled from any point on the cell surface\n\n**Paramoecium** is also unicellular but has a definite shape — it uses **cilia** covering its surface to move food toward a specific fixed intake spot, unlike Amoeba which can engulf from anywhere.",
+      "highlights": [
+        {
+          "type": "tip",
+          "label": "Exam Tip",
+          "text": "Amoeba = pseudopodia + food vacuole (no fixed shape). Paramoecium = cilia + fixed oral groove (definite shape). These contrasts are frequently tested."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q5_1",
+          "question": "The temporary finger-like extensions used by Amoeba to capture food are called:",
+          "options": ["Cilia", "Flagella", "Pseudopodia", "Villi"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Pseudopodia are temporary extensions of the cell membrane and cytoplasm that Amoeba uses to engulf food particles (a process called phagocytosis)."
+        },
+        {
+          "id": "q5_2",
+          "question": "In Paramoecium, food is moved toward the intake spot by:",
+          "options": ["Pseudopodia", "Cilia", "Flagella", "Enzymes"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "Paramoecium uses cilia — hair-like projections covering its entire surface — to sweep food toward a specialised oral groove for ingestion."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "landmark": 2,
+      "title": "The Human Alimentary Canal",
+      "subtitle": "The journey of food from mouth to anus",
+      "difficulty": 2,
+      "estimatedMinutes": 9,
+      "tags": ["nutrition", "digestion", "human", "exam-important"],
+      "keywords": ["alimentary canal", "saliva", "amylase", "stomach", "HCl", "pepsin", "bile", "small intestine", "villi", "pancreas", "peristalsis"],
+      "content": "The **alimentary canal** is a long muscular tube running from mouth to anus, with specialised regions for each stage of digestion.\n\n**Mouth**: Teeth physically crush food. Salivary glands produce **saliva** containing salivary amylase, which begins breaking starch into simple sugars. The tongue shapes food into a bolus.\n\n**Oesophagus**: A muscular tube. **Peristalsis** — rhythmic wave-like contractions — pushes food downward into the stomach.\n\n**Stomach**: Secretes gastric juice containing (1) **HCl** — creates acidic pH ~2, activates pepsinogen, kills bacteria; (2) **Pepsin** — enzyme that digests proteins; (3) **Mucus** — protects stomach wall from HCl.\n\n**Small Intestine**: This is where complete digestion occurs. It receives bile (from liver), pancreatic juice (from pancreas), and intestinal juice. **Bile** emulsifies fats and neutralises acid from stomach. **Villi** — tiny finger-like projections lining the small intestine — massively increase surface area for absorption.\n\n**Large Intestine**: Mainly absorbs water from undigested matter. Remaining waste forms faeces, excreted through the anus.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Digestion Summary",
+          "text": "Mouth → Starch → Simple Sugar (salivary amylase)\nStomach → Protein → Peptides (pepsin + HCl)\nSmall Intestine → ALL nutrients fully digested\nLarge Intestine → Water absorbed → Faeces formed"
+        },
+        {
+          "type": "important",
+          "label": "Key Facts",
+          "text": "Complete digestion of ALL three food types (carbohydrates, proteins, fats) happens in the SMALL INTESTINE. Herbivores need longer small intestines than carnivores because cellulose is harder to digest."
+        },
+        {
+          "type": "tip",
+          "label": "Exam Tip",
+          "text": "Bile does NOT contain enzymes — it's a digestive juice but NOT a digestive enzyme. Bile only emulsifies (breaks into droplets) fats for lipase to act on."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q6_1",
+          "question": "The enzyme present in saliva that acts on starch is:",
+          "options": ["Pepsin", "Trypsin", "Salivary Amylase", "Lipase"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Salivary amylase (also called ptyalin) breaks down starch into simple sugars like maltose. This is the first chemical digestion step."
+        },
+        {
+          "id": "q6_2",
+          "question": "What is the role of bile juice in digestion?",
+          "options": ["Digest proteins directly", "Emulsify fats into smaller droplets", "Break down starch", "Absorb water"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "Bile emulsifies fats — it breaks large fat globules into much smaller droplets, increasing the surface area for lipase enzymes to work on. Bile also neutralises acidic food from the stomach."
+        },
+        {
+          "id": "q6_3",
+          "question": "The site of COMPLETE digestion of carbohydrates, proteins and fats is:",
+          "options": ["Stomach", "Mouth", "Small intestine", "Large intestine"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "The small intestine receives secretions from the liver (bile), pancreas (pancreatic juice), and its own walls (intestinal juice) — together completing the digestion of all three food types."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "landmark": 2,
+      "title": "Absorption and Assimilation",
+      "subtitle": "How digested food enters the bloodstream",
+      "difficulty": 2,
+      "estimatedMinutes": 5,
+      "tags": ["nutrition", "absorption", "villi"],
+      "keywords": ["villi", "microvilli", "absorption", "lacteal", "lymph", "assimilation", "large intestine"],
+      "content": "After digestion, the small, soluble molecules need to cross from the intestine into the bloodstream. This happens through millions of tiny projections called **villi**.\n\nEach villus is lined with even smaller projections called **microvilli**, creating an enormous total surface area. Each villus contains:\n- A network of blood capillaries (absorb glucose and amino acids)\n- A **lacteal** — a lymph vessel (absorbs fatty acids and glycerol)\n\n**Assimilation** is what happens after absorption — the body actually uses these nutrients for energy production, growth, and repair. Glucose is used immediately for respiration or stored as glycogen. Amino acids build proteins. Fatty acids are used for cell membrane building and stored fat.\n\nThe large intestine absorbs most of the remaining water, so faeces are solid by the time they reach the rectum.",
+      "highlights": [
+        {
+          "type": "important",
+          "label": "Surface Area",
+          "text": "Villi + microvilli increase the absorptive surface area of the small intestine to approximately 200 m² — the size of a tennis court — in a structure only ~6 metres long."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q7_1",
+          "question": "Fatty acids and glycerol after absorption enter which structure in the villi?",
+          "options": ["Blood capillaries", "Lacteal (lymph vessel)", "Xylem", "Vein"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "Glucose and amino acids enter blood capillaries directly. But fatty acids and glycerol enter the lacteal — a lymph vessel — because fats are reassembled into larger molecules (chylomicrons) that are too large for capillaries."
+        },
+        {
+          "id": "q7_2",
+          "question": "The process by which absorbed nutrients are used by body cells is called:",
+          "options": ["Digestion", "Absorption", "Assimilation", "Excretion"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Assimilation is the final stage — body cells actually incorporate and use the absorbed nutrients for energy, growth, and repair."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "landmark": 2,
+      "title": "Nutrition in Plants — Special Cases",
+      "subtitle": "Parasitic, insectivorous, and symbiotic plant nutrition",
+      "difficulty": 3,
+      "estimatedMinutes": 5,
+      "tags": ["nutrition", "plants", "parasitic", "special"],
+      "keywords": ["cuscuta", "insectivorous plants", "venus flytrap", "pitcher plant", "rhizobium", "symbiosis", "nitrogen fixation"],
+      "content": "While most plants use photosynthesis, some have evolved alternative or supplementary nutrition strategies.\n\n**Parasitic Plants**: *Cuscuta* (dodder) is a flowering plant with no chlorophyll. It wraps around a host plant and sends haustoria (special feeding roots) into the host's tissues to absorb nutrients directly.\n\n**Insectivorous Plants**: Plants like *Venus Flytrap* and *Pitcher Plant* grow in nitrogen-poor soils. They trap insects and secrete digestive enzymes to obtain nitrogen from them — combining autotrophic (photosynthesis) with heterotrophic (digesting insects) nutrition.\n\n**Symbiotic Nitrogen Fixation**: *Rhizobium* bacteria live in root nodules of leguminous plants (beans, peas). The bacteria fix atmospheric nitrogen into ammonia — which the plant uses. In return, the plant provides glucose and shelter to the bacteria. This is a classic example of mutualism.",
+      "highlights": [
+        {
+          "type": "example",
+          "label": "Examples to Remember",
+          "text": "Cuscuta = parasitic (no chlorophyll, uses host). Venus Flytrap = insectivorous (low-nitrogen soil). Rhizobium = symbiotic nitrogen fixer in legume roots."
+        },
+        {
+          "type": "tip",
+          "label": "Higher Order Question",
+          "text": "Insectivorous plants ARE autotrophs (they photosynthesise) but supplement nitrogen through insect digestion. They're not heterotrophs."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q8_1",
+          "question": "Cuscuta (dodder plant) is an example of:",
+          "options": ["Autotrophic nutrition", "Insectivorous nutrition", "Parasitic nutrition", "Saprotrophic nutrition"],
+          "correct": 2,
+          "difficulty": 2,
+          "explanation": "Cuscuta has no chlorophyll so cannot photosynthesise. It attaches to a host plant and absorbs nutrients through haustoria — making it a classic plant parasite."
+        },
+        {
+          "id": "q8_2",
+          "question": "Rhizobium bacteria in legume root nodules perform which function?",
+          "options": ["Photosynthesis", "Nitrogen fixation", "Fat digestion", "Water absorption"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "Rhizobium converts atmospheric nitrogen (N₂) into ammonia/nitrates that plants can use. This nitrogen fixation is essential since plants cannot directly use N₂ gas."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "landmark": 3,
+      "title": "Introduction to Respiration",
+      "subtitle": "How cells extract energy from food molecules",
+      "difficulty": 1,
+      "estimatedMinutes": 5,
+      "tags": ["respiration", "ATP", "energy", "glycolysis"],
+      "keywords": ["respiration", "ATP", "glycolysis", "pyruvate", "cytoplasm", "mitochondria", "energy currency"],
+      "content": "Respiration is the process of **breaking down food to release energy** in a form the cell can directly use — called **ATP** (Adenosine Triphosphate).\n\nThe first step — **glycolysis** — happens in the **cytoplasm** and occurs in ALL organisms, with or without oxygen:\n\nGlucose (6C) → 2 Pyruvate (3C) + Small amount of ATP\n\nWhat happens to pyruvate next depends on whether oxygen is available. This splits respiration into two major pathways — aerobic (with oxygen) and anaerobic (without oxygen).\n\nATP is called the **energy currency** of the cell because it stores energy in a universal, transferable form. Every cellular activity — muscle contraction, protein synthesis, nerve impulses, active transport — runs on ATP.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Overall Aerobic Respiration",
+          "text": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + Energy (36-38 ATP)"
+        },
+        {
+          "type": "important",
+          "label": "Key Locations",
+          "text": "Glycolysis (glucose → pyruvate) = CYTOPLASM\nAerobic breakdown of pyruvate = MITOCHONDRIA\nAnaerobic breakdown = CYTOPLASM (no mitochondria needed)"
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q9_1",
+          "question": "The first step of respiration (glycolysis) takes place in the:",
+          "options": ["Mitochondria", "Nucleus", "Cytoplasm", "Chloroplast"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Glycolysis — the breakdown of glucose to pyruvate — occurs in the cytoplasm of ALL cells. It doesn't require oxygen and is the universal first step of respiration."
+        },
+        {
+          "id": "q9_2",
+          "question": "ATP is called the energy currency of the cell because:",
+          "options": ["It contains carbon", "It stores energy in a universally usable form", "It comes from food directly", "It produces oxygen"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "ATP stores chemical energy in its phosphate bonds. When cells need energy, ATP is hydrolysed to ADP, releasing ~30.5 kJ/mol. This universal mechanism works for all cellular activities."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "landmark": 3,
+      "title": "Aerobic vs Anaerobic Respiration",
+      "subtitle": "Comparing energy release with and without oxygen",
+      "difficulty": 2,
+      "estimatedMinutes": 7,
+      "tags": ["respiration", "aerobic", "anaerobic", "exam-important"],
+      "keywords": ["aerobic", "anaerobic", "ethanol", "lactic acid", "fermentation", "yeast", "muscle cramps", "oxygen debt"],
+      "content": "After glycolysis produces pyruvate, the cell faces a fork in the road depending on oxygen availability.\n\n**Aerobic Respiration** (with oxygen): Pyruvate enters the mitochondria and is completely broken down into CO₂ and water, releasing a large amount of energy (~36-38 ATP per glucose).\n\n**Anaerobic Respiration in Yeast**: Without oxygen, yeast converts pyruvate into **ethanol + CO₂ + small energy**. This is **fermentation** — used in brewing (alcohol production) and baking (CO₂ makes bread rise).\n\n**Anaerobic Respiration in Muscles**: Without enough oxygen, muscle cells convert pyruvate into **lactic acid + small energy**. This happens during sudden intense exercise when oxygen delivery cannot keep up with demand. Lactic acid build-up causes the burning sensation — **muscle cramps**.\n\nKey contrast: Aerobic respiration yields ~19× more ATP than anaerobic from the same glucose molecule.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Anaerobic Pathways",
+          "text": "YEAST: Pyruvate → Ethanol + CO₂ + 2 ATP\nMUSCLES: Pyruvate → Lactic Acid + 2 ATP\nAEROBIC: Pyruvate → CO₂ + H₂O + 36-38 ATP"
+        },
+        {
+          "type": "important",
+          "label": "Muscle Cramps",
+          "text": "During sudden intense exercise, O₂ supply to muscles is insufficient. Pyruvate → Lactic acid. Build-up of lactic acid causes muscle cramps. This is relieved by rest, which allows aerobic breakdown of lactic acid to resume."
+        },
+        {
+          "type": "tip",
+          "label": "Exam Tip",
+          "text": "Fermentation by yeast and lactic acid fermentation in muscles are both asked frequently. Know WHICH pathway each uses and WHAT is produced."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q10_1",
+          "question": "Which pathway does yeast use for respiration in the ABSENCE of oxygen?",
+          "options": ["Aerobic — producing CO₂ and H₂O", "Anaerobic — producing ethanol and CO₂", "Anaerobic — producing lactic acid", "Aerobic — producing ethanol only"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "In the absence of oxygen, yeast carries out anaerobic respiration (fermentation) producing ethanol and carbon dioxide — the basis of brewing and baking industries."
+        },
+        {
+          "id": "q10_2",
+          "question": "Muscle cramps during sudden intense exercise are caused by:",
+          "options": ["Excess oxygen in muscles", "Build-up of lactic acid", "Build-up of ethanol", "Shortage of glucose"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "When oxygen supply cannot meet demand during intense exercise, pyruvate in muscles converts to lactic acid anaerobically. This lactic acid build-up causes the characteristic burning cramp sensation."
+        },
+        {
+          "id": "q10_3",
+          "question": "Compared to aerobic respiration, anaerobic respiration produces:",
+          "options": ["More energy", "The same energy", "Much less energy", "No energy"],
+          "correct": 2,
+          "difficulty": 2,
+          "explanation": "Aerobic respiration produces ~36-38 ATP per glucose molecule. Anaerobic respiration only produces 2 ATP — about 19 times less energy from the same glucose."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "landmark": 3,
+      "title": "Human Respiratory System",
+      "subtitle": "Lungs, alveoli, and the mechanics of breathing",
+      "difficulty": 2,
+      "estimatedMinutes": 7,
+      "tags": ["respiration", "lungs", "alveoli", "human", "breathing"],
+      "keywords": ["alveoli", "lungs", "trachea", "bronchi", "bronchioles", "haemoglobin", "diaphragm", "breathing", "gas exchange"],
+      "content": "In humans, breathing brings oxygen into the body and removes CO₂. The path of air:\n\n**Nostrils → Nasal Passage → Pharynx → Larynx → Trachea → Bronchi → Bronchioles → Alveoli**\n\nCartilage rings in the trachea keep the airway open. The trachea branches into two bronchi, each leading into a lung, then further into bronchioles.\n\n**Alveoli** — balloon-like structures at the end of bronchioles — are the actual gas exchange sites. Features that make them efficient:\n- Extremely thin walls (one cell thick)\n- Vast number (~700 million in humans)\n- Rich blood capillary network\n- Moist inner surface for gas dissolution\n- Total surface area ~80 m²\n\n**Gas exchange**: O₂ diffuses from alveoli into blood; CO₂ diffuses from blood into alveoli for exhalation.\n\n**Haemoglobin** — respiratory pigment in red blood cells with very high affinity for O₂. CO₂ is mainly transported dissolved in plasma as carbonic acid.",
+      "highlights": [
+        {
+          "type": "important",
+          "label": "Alveoli Design",
+          "text": "Alveoli are perfectly engineered for gas exchange: thin walls for short diffusion distance, moist surface for gas to dissolve, massive surface area (~80 m²), and dense capillary network for continuous blood flow."
+        },
+        {
+          "type": "formula",
+          "label": "Transport of Gases",
+          "text": "O₂ Transport: Haemoglobin (RBCs) → Oxyhaemoglobin → Tissues\nCO₂ Transport: ~70% as bicarbonate in plasma, ~23% bound to haemoglobin"
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q11_1",
+          "question": "What structure in the lungs is the actual site of gas exchange?",
+          "options": ["Bronchi", "Bronchioles", "Alveoli", "Trachea"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Alveoli are the tiny balloon-like structures at the end of bronchioles where actual gas exchange occurs. O₂ diffuses from alveolar air into blood capillaries, and CO₂ diffuses the other way."
+        },
+        {
+          "id": "q11_2",
+          "question": "Haemoglobin is primarily responsible for transporting:",
+          "options": ["CO₂ in plasma", "Glucose in blood", "Oxygen in RBCs", "Urea to kidneys"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Haemoglobin in red blood corpuscles has a high affinity for oxygen, forming oxyhaemoglobin in the lungs and releasing O₂ at body tissues."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "landmark": 3,
+      "title": "Respiration in Other Organisms",
+      "subtitle": "Gills, skin, tracheae — diverse respiratory strategies",
+      "difficulty": 2,
+      "estimatedMinutes": 5,
+      "tags": ["respiration", "fish", "insects", "plants", "comparative"],
+      "keywords": ["gills", "fish", "operculum", "insects", "tracheae", "spiracles", "earthworm", "skin", "plants", "stomata"],
+      "content": "Not all organisms breathe through lungs. Evolution has produced diverse solutions to the oxygen problem.\n\n**Fish**: Take in water through the mouth → force it over **gills** → dissolved O₂ absorbed into blood → CO₂ expelled → water exits through gill slits (covered by the **operculum**). Fish breathe faster than land animals because water contains far less dissolved O₂ than air.\n\n**Insects**: Have no lungs. Instead, a network of tubes called **tracheae** branch throughout the body, delivering O₂ directly to cells. Air enters through tiny openings called **spiracles** on the body surface.\n\n**Earthworms**: Breathe through their **moist skin**. O₂ and CO₂ simply diffuse through the skin surface into and out of blood. Must stay moist — if they dry out, they cannot breathe and die.\n\n**Plants**: Exchange gases through **stomata** (leaves) and lenticels (stems). Large intercellular air spaces ensure all cells have access to air.",
+      "highlights": [
+        {
+          "type": "important",
+          "label": "Why Fish Breathe Faster",
+          "text": "Dissolved O₂ in water is much less than in air. Fish must pump much more water over gills per minute compared to the volume of air land animals breathe. Hence higher breathing rate."
+        },
+        {
+          "type": "tip",
+          "label": "Common Features",
+          "text": "All respiratory surfaces share: (1) large surface area, (2) thin walls, (3) moist surface, (4) rich blood supply or direct air contact, (5) ventilation mechanism."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q12_1",
+          "question": "Insects breathe through a network of tubes called:",
+          "options": ["Gills", "Lungs", "Tracheae", "Stomata"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Insects use a tracheal system — a network of air tubes (tracheae) that deliver oxygen directly to cells through tiny openings called spiracles. They don't use blood for oxygen transport."
+        },
+        {
+          "id": "q12_2",
+          "question": "Earthworms breathe through their:",
+          "options": ["Lungs", "Gills", "Tracheae", "Moist skin"],
+          "correct": 3,
+          "difficulty": 1,
+          "explanation": "Earthworms lack any specialised respiratory organ. Gas exchange occurs through their thin, moist skin by simple diffusion. This is why earthworms die if they dry out."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "landmark": 4,
+      "title": "Blood — Composition and Function",
+      "subtitle": "The fluid connective tissue that sustains all body cells",
+      "difficulty": 1,
+      "estimatedMinutes": 6,
+      "tags": ["transportation", "blood", "plasma", "RBC", "WBC"],
+      "keywords": ["blood", "plasma", "RBC", "WBC", "platelets", "haemoglobin", "lymph", "tissue fluid"],
+      "content": "Blood is a **fluid connective tissue** that transports oxygen, food molecules, CO₂, waste, hormones, and salts to and from every cell.\n\n**Plasma** (55% of blood): Yellowish liquid carrying dissolved substances — glucose, amino acids, CO₂, urea, hormones, and salts.\n\n**Red Blood Corpuscles (RBCs)**: Disc-shaped, contain haemoglobin for O₂ transport. Have no nucleus in mature form (in mammals).\n\n**White Blood Corpuscles (WBCs)**: Immune defence — they engulf pathogens (phagocytosis) or produce antibodies.\n\n**Platelets**: Small cell fragments that clump at wound sites and initiate blood clotting.\n\n**Lymph (Tissue Fluid)**: When plasma escapes from capillaries into intercellular spaces, it becomes tissue fluid (lymph). It is colourless, contains less protein than plasma, and carries digested fat from the intestine. It eventually drains back into the bloodstream via lymphatic vessels.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Blood Components",
+          "text": "Blood = Plasma (55%) + Formed Elements (45%)\nFormed Elements = RBCs + WBCs + Platelets"
+        },
+        {
+          "type": "tip",
+          "label": "Lymph vs Blood",
+          "text": "Lymph is similar to plasma but (1) colourless, (2) less protein, (3) carries fat from intestine, (4) moves in one direction (toward heart), (5) no RBCs."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q13_1",
+          "question": "Which component of blood helps in clotting at wound sites?",
+          "options": ["RBCs", "WBCs", "Platelets", "Plasma"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Platelets (thrombocytes) are small cell fragments that congregate at injury sites, releasing clotting factors that form a fibrin mesh — the basis of blood clots."
+        },
+        {
+          "id": "q13_2",
+          "question": "Lymph differs from blood plasma because it:",
+          "options": ["Contains more protein", "Is red and contains RBCs", "Is colourless with less protein", "Contains more glucose"],
+          "correct": 2,
+          "difficulty": 2,
+          "explanation": "Lymph (tissue fluid) forms when plasma leaks through capillary walls. It's similar to plasma but colourless (no RBCs) and contains less protein (large proteins cannot pass through capillary walls)."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "landmark": 4,
+      "title": "The Human Heart",
+      "subtitle": "Structure, chambers, and the double circulation",
+      "difficulty": 2,
+      "estimatedMinutes": 9,
+      "tags": ["transportation", "heart", "circulation", "exam-important"],
+      "keywords": ["heart", "atrium", "ventricle", "aorta", "pulmonary", "double circulation", "valves", "systole", "diastole", "blood pressure"],
+      "content": "The heart is a muscular organ — roughly the size of your fist — that pumps blood continuously throughout life. It has **4 chambers** to keep oxygenated and deoxygenated blood completely separate.\n\n**Right Atrium**: Receives deoxygenated blood from the body via the vena cava.\n**Right Ventricle**: Pumps deoxygenated blood to the lungs via the pulmonary artery.\n**Left Atrium**: Receives oxygenated blood returning from lungs via pulmonary veins.\n**Left Ventricle**: Pumps oxygenated blood to the ENTIRE body via the aorta. Has the THICKEST walls (needs highest pressure).\n\n**Double Circulation**: Blood passes through the heart TWICE per complete cycle:\n1. **Pulmonary circulation**: Heart → Lungs → Heart (deoxygenated → oxygenated)\n2. **Systemic circulation**: Heart → Body → Heart (oxygenated → deoxygenated)\n\n**Valves** ensure blood flows in one direction only — no backflow allowed.\n\nNormal blood pressure = **120/80 mm Hg** (systolic/diastolic).",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Double Circulation Flow",
+          "text": "PULMONARY: Right Ventricle → Lungs → Left Atrium\nSYSTEMIC: Left Ventricle → Body → Right Atrium\n(Fish have single circulation — 2 chambers only)"
+        },
+        {
+          "type": "important",
+          "label": "Why Double Circulation?",
+          "text": "Separation ensures oxygenated and deoxygenated blood NEVER mix. Left ventricle's thick walls maintain high systemic pressure for efficient O₂ delivery. This supports warm-bloodedness in mammals and birds."
+        },
+        {
+          "type": "tip",
+          "label": "Exam Tip",
+          "text": "Arteries carry blood AWAY from heart. Veins carry blood TOWARD heart. EXCEPTION: Pulmonary artery carries deoxygenated blood, pulmonary veins carry oxygenated blood — the opposite of usual!"
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q14_1",
+          "question": "Which chamber of the heart pumps oxygenated blood to the entire body?",
+          "options": ["Right atrium", "Right ventricle", "Left atrium", "Left ventricle"],
+          "correct": 3,
+          "difficulty": 1,
+          "explanation": "The left ventricle has the thickest muscular walls and pumps oxygenated blood through the aorta to the entire body at high pressure."
+        },
+        {
+          "id": "q14_2",
+          "question": "Double circulation means blood passes through the heart:",
+          "options": ["Once per cycle", "Twice per cycle", "Three times per cycle", "Continuously without returning"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "In humans (and all mammals), blood passes through the heart TWICE per complete circuit — once through the pulmonary circuit (lungs) and once through the systemic circuit (body)."
+        },
+        {
+          "id": "q14_3",
+          "question": "The pulmonary artery is unusual because it:",
+          "options": ["Carries blood to the lungs from the left ventricle", "Carries deoxygenated blood (unlike most arteries)", "Is the largest artery in the body", "Carries blood to the heart"],
+          "correct": 1,
+          "difficulty": 3,
+          "explanation": "The pulmonary artery carries deoxygenated blood from the RIGHT ventricle to the lungs — the opposite of what most arteries do. Similarly, pulmonary veins carry oxygenated blood from lungs to the heart."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "landmark": 4,
+      "title": "Blood Vessels and Blood Pressure",
+      "subtitle": "Arteries, veins, capillaries — structure and function",
+      "difficulty": 2,
+      "estimatedMinutes": 5,
+      "tags": ["transportation", "blood vessels", "arteries", "veins", "capillaries"],
+      "keywords": ["arteries", "veins", "capillaries", "blood pressure", "hypertension", "valves", "elastic walls"],
+      "content": "Three types of blood vessels form the circulatory network:\n\n**Arteries**: Carry blood AWAY from the heart. Have thick, elastic, muscular walls to withstand high pressure from each heartbeat. No valves (pressure is high enough to prevent backflow).\n\n**Veins**: Carry blood TOWARD the heart. Thin walls (blood is at lower pressure). Have **valves** — flap-like structures that prevent backflow since pressure is too low to prevent it naturally.\n\n**Capillaries**: Microscopic vessels with walls only **one cell thick**. These are the actual sites of exchange — O₂, glucose, and nutrients diffuse out to cells; CO₂ and waste diffuse in.\n\n**Blood Pressure**: The force exerted by blood against artery walls.\n- Normal: **120/80 mm Hg** (120 = systolic during contraction; 80 = diastolic during relaxation)\n- **Hypertension** (high BP): Due to narrowing of arterioles. Increases risk of artery rupture or heart attack.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Blood Vessel Comparison",
+          "text": "ARTERIES: Thick walls, elastic, no valves, high pressure, away from heart\nVEINS: Thin walls, have valves, low pressure, toward heart\nCAPILLARIES: 1-cell thick, exchange sites, connect arteries to veins"
+        },
+        {
+          "type": "tip",
+          "label": "Memory Aid",
+          "text": "Arteries = Away from heart (both start with A). Veins = toward heart (V points inward). Capillaries = where exchange happens (Cap = capacity for exchange)."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q15_1",
+          "question": "Which blood vessels are the site of material exchange between blood and body tissues?",
+          "options": ["Arteries", "Veins", "Capillaries", "Lymph vessels"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Capillaries have walls only one cell thick, allowing oxygen, nutrients, CO₂, and wastes to diffuse between blood and body cells."
+        },
+        {
+          "id": "q15_2",
+          "question": "Normal blood pressure in a healthy adult is:",
+          "options": ["80/120 mm Hg", "120/80 mm Hg", "140/90 mm Hg", "100/60 mm Hg"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "Normal blood pressure is 120 mm Hg systolic (during heart contraction) over 80 mm Hg diastolic (during heart relaxation). Written as 120/80 mm Hg."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "landmark": 4,
+      "title": "Transport in Plants",
+      "subtitle": "Xylem, phloem, and transpiration",
+      "difficulty": 2,
+      "estimatedMinutes": 8,
+      "tags": ["transportation", "plants", "xylem", "phloem", "transpiration", "exam-important"],
+      "keywords": ["xylem", "phloem", "transpiration", "translocation", "root pressure", "water potential", "osmosis", "sucrose", "source", "sink"],
+      "content": "Plants transport two things: water/minerals (through xylem) and food/sugars (through phloem).\n\n**Xylem Transport (Water and Minerals)**:\n1. Roots actively absorb mineral ions → creates low water potential\n2. Water enters root cells by osmosis → builds **root pressure**\n3. **Transpiration pull**: Water evaporating from leaves through stomata creates tension that pulls the water column upward\n4. Water moves as a continuous column from roots → stem → leaves\n\nThis is driven entirely by **physical forces** — no metabolic energy needed.\n\n**Phloem Transport (Translocation)**:\n1. Leaves produce sucrose via photosynthesis (the 'source')\n2. Sucrose is actively loaded into phloem using ATP\n3. This creates high osmotic pressure → water enters → pressure increases\n4. Sucrose flows to 'sinks' (growing regions, roots, fruits) via pressure flow\n\nPhloem transport requires **metabolic energy (ATP)** and can move material in both directions.\n\n**Transpiration** also creates a cooling effect and helps maintain turgidity (rigidity) of plant cells.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Key Comparison",
+          "text": "XYLEM: Water + minerals, UPWARD only, PHYSICAL forces (transpiration pull + root pressure)\nPHLOEM: Food (sucrose), BOTH directions, METABOLIC energy (ATP)"
+        },
+        {
+          "type": "important",
+          "label": "Why Phloem Needs ATP",
+          "text": "Loading sucrose into phloem against concentration gradient requires active transport — hence ATP. Xylem needs no energy because it uses the physical phenomenon of transpiration pull and cohesion-tension."
+        },
+        {
+          "type": "tip",
+          "label": "Exam Tip",
+          "text": "A ring of bark removed from a tree trunk (girdling) kills the tree SLOWLY — phloem (just inside bark) is removed, stopping food transport. Xylem (deeper wood) remains but roots eventually starve."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q16_1",
+          "question": "Which tissue transports water and minerals in plants?",
+          "options": ["Phloem", "Xylem", "Cambium", "Epidermis"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "Xylem transports water and minerals absorbed from soil upward through the plant. It consists of dead hollow tubular cells (vessel elements and tracheids)."
+        },
+        {
+          "id": "q16_2",
+          "question": "The loss of water vapour from aerial parts of a plant is called:",
+          "options": ["Transpiration", "Translocation", "Osmosis", "Guttation"],
+          "correct": 0,
+          "difficulty": 1,
+          "explanation": "Transpiration is the evaporation of water from leaves (mainly through stomata). It creates a suction force (transpiration pull) that drives water movement up through xylem."
+        },
+        {
+          "id": "q16_3",
+          "question": "Transport of food through phloem requires metabolic energy because:",
+          "options": ["Food is very heavy", "Sucrose must be loaded against concentration gradient", "Phloem cells are dead", "Roots are too far from leaves"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "Loading sucrose into phloem cells requires active transport against the concentration gradient, which demands ATP energy."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "landmark": 5,
+      "title": "Introduction to Excretion",
+      "subtitle": "Why organisms must remove metabolic waste",
+      "difficulty": 1,
+      "estimatedMinutes": 4,
+      "tags": ["excretion", "waste", "urea", "basics"],
+      "keywords": ["excretion", "urea", "uric acid", "nitrogenous waste", "metabolic waste", "CO2"],
+      "content": "During metabolic activities, organisms produce waste by-products that become **toxic if they accumulate**. Excretion is the removal of these harmful metabolic waste products.\n\nThe main types of metabolic waste:\n- **CO₂**: From respiration. Removed through respiratory surfaces.\n- **Water**: Excess water from metabolic reactions.\n- **Nitrogenous waste**: From protein metabolism. In humans this is **urea** (produced in liver from amino acid breakdown).\n\nDifferent organisms excrete differently:\n- **Unicellular organisms**: Simple diffusion from body surface\n- **Insects/Birds/Reptiles**: Uric acid (less toxic, insoluble — conserves water)\n- **Mammals**: Urea (more soluble — requires water to excrete)\n\n**Important distinction**: Excretion ≠ Egestion. Excretion removes **metabolic waste produced inside cells**. Egestion (defecation) removes **undigested food** that was never actually absorbed into body.",
+      "highlights": [
+        {
+          "type": "important",
+          "label": "Excretion vs Egestion",
+          "text": "Excretion = removal of METABOLIC waste (urea, CO₂) produced by body processes.\nEgestion = removal of UNDIGESTED food that passed through gut without being absorbed.\nThese are completely different processes!"
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q17_1",
+          "question": "The main nitrogenous waste product in humans is:",
+          "options": ["Uric acid", "Ammonia", "Urea", "Creatine"],
+          "correct": 2,
+          "difficulty": 1,
+          "explanation": "Urea is the primary nitrogenous waste in humans, produced in the liver from the breakdown of excess amino acids (deamination)."
+        },
+        {
+          "id": "q17_2",
+          "question": "Egestion is different from excretion because it involves:",
+          "options": ["Removal of metabolic waste from cells", "Removal of undigested food from the gut", "Filtration of blood by kidneys", "Removal of CO₂ from lungs"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "Egestion is the removal of undigested food (faeces) from the alimentary canal. This material was never absorbed into the body — it's not metabolic waste produced by cells."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "landmark": 5,
+      "title": "The Human Excretory System",
+      "subtitle": "Kidneys, nephrons, and urine formation",
+      "difficulty": 2,
+      "estimatedMinutes": 9,
+      "tags": ["excretion", "kidney", "nephron", "urine", "exam-important"],
+      "keywords": ["kidney", "nephron", "glomerulus", "bowman's capsule", "tubule", "filtration", "reabsorption", "urine", "ureter", "urinary bladder", "dialysis"],
+      "content": "The human excretory system consists of: **2 kidneys, 2 ureters, 1 urinary bladder, 1 urethra**.\n\nThe kidney's functional unit is the **nephron** — millions per kidney. Each nephron has:\n1. **Glomerulus**: A knot of capillaries inside Bowman's capsule. Blood is filtered under high pressure. Small molecules (water, glucose, urea, salts, amino acids) filter into the Bowman's capsule. Large proteins and RBCs stay in blood.\n2. **Bowman's Capsule**: Cup-shaped structure that collects the filtrate.\n3. **Renal Tubule**: As filtrate flows through, useful substances (glucose, amino acids, most water, salts) are **selectively reabsorbed** back into surrounding capillaries. What remains becomes urine.\n4. **Collecting Duct**: Urine drains to the ureter → bladder → urethra.\n\n**Key numbers to remember**: ~180 L filtrate produced daily, but only **1-2 L** excreted as urine — ~99% is reabsorbed!\n\n**Artificial Kidney (Dialysis)**: Used when kidneys fail. Blood is circulated through tubes surrounded by a dialysing fluid. Waste products diffuse across the semipermeable membrane.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Urine Formation Steps",
+          "text": "Step 1 — FILTRATION: Blood → Glomerulus → Bowman's Capsule (under pressure)\nStep 2 — REABSORPTION: Tubule selectively reabsorbs glucose, amino acids, water, salts\nStep 3 — SECRETION: Remaining wastes → concentrated urine"
+        },
+        {
+          "type": "important",
+          "label": "Key Numbers",
+          "text": "180 L filtrate formed daily. Only 1-2 L excreted. The remaining ~178 L is reabsorbed! This massive reabsorption is why kidneys consume 25% of the heart's output despite being small organs."
+        },
+        {
+          "type": "tip",
+          "label": "Exam Tip",
+          "text": "The Bowman's capsule surrounds the glomerulus. A common trick question: the glomerulus is INSIDE the Bowman's capsule, not the other way around."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q18_1",
+          "question": "The basic filtration and functional unit of the kidney is called:",
+          "options": ["Alveolus", "Nephron", "Glomerulus", "Bowman's capsule"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "The nephron is the structural and functional unit of the kidney. Each kidney contains approximately 1 million nephrons. It includes the glomerulus, Bowman's capsule, and renal tubule."
+        },
+        {
+          "id": "q18_2",
+          "question": "What percentage of kidney filtrate is typically reabsorbed by the tubules?",
+          "options": ["About 50%", "About 75%", "About 90%", "About 99%"],
+          "correct": 3,
+          "difficulty": 2,
+          "explanation": "The kidneys filter 180 L/day but excrete only 1-2 L — meaning approximately 99% is reabsorbed. This massive selective reabsorption of glucose, amino acids, water, and salts is essential."
+        },
+        {
+          "id": "q18_3",
+          "question": "In haemodialysis, waste products pass from blood into dialysing fluid by:",
+          "options": ["Active transport", "Osmosis", "Diffusion", "Pressure filtration"],
+          "correct": 2,
+          "difficulty": 3,
+          "explanation": "In an artificial kidney machine, waste products pass from blood (high concentration) into dialysing fluid (low concentration) by simple diffusion across a semipermeable membrane."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "landmark": 5,
+      "title": "Excretion in Plants",
+      "subtitle": "How plants handle and eliminate metabolic waste",
+      "difficulty": 2,
+      "estimatedMinutes": 5,
+      "tags": ["excretion", "plants", "transpiration", "vacuoles"],
+      "keywords": ["plants", "stomata", "transpiration", "vacuoles", "resins", "gums", "leaf fall", "dead cells"],
+      "content": "Plants produce waste too, but their excretory strategies are completely different from animals.\n\n**Gaseous wastes**: O₂ (from photosynthesis) and CO₂ (from respiration) are released through **stomata** and **lenticels** on stem surfaces. Note: during daylight, the O₂ from photosynthesis far exceeds the CO₂ from respiration, so the net exchange appears as O₂ release.\n\n**Excess water**: Released as vapour through transpiration via stomata.\n\n**Other metabolic wastes**: Plants use an elegant strategy — they store waste in **vacuoles** of dead cells, accumulate it as **resins and gums** in old xylem tissue, or concentrate waste in **leaves** which are then shed seasonally (leaf fall in autumn).\n\n**Root excretion**: Some organic wastes are excreted into the surrounding soil through roots.\n\nA key insight: plants have far less metabolic waste than animals because they don't move (no muscle activity), maintain stable temperature, and use their 'wastes' (like CO₂ and O₂) in other processes.",
+      "highlights": [
+        {
+          "type": "tip",
+          "label": "Plant Advantage",
+          "text": "Many plant tissues consist of dead cells (xylem vessel elements, cork cells). Plants can store wastes safely in these dead cells without causing harm — a strategy unavailable to animals."
+        },
+        {
+          "type": "example",
+          "label": "Examples",
+          "text": "Resin: Pine trees store resin in xylem channels. Rubber (latex): stored in special channels in rubber trees. Tannins: stored in bark (used by humans in tanning leather). Alkaloids: stored in vacuoles."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q19_1",
+          "question": "How do plants primarily store waste products other than gases?",
+          "options": ["Excrete through roots only", "Store in vacuoles, as resins/gums, or shed in leaves", "Dissolve them in water", "Convert them to glucose"],
+          "correct": 1,
+          "difficulty": 1,
+          "explanation": "Plants store waste in cellular vacuoles, as resins and gums in old xylem, or in leaves that are eventually shed. This strategy of long-term storage in dead cells is unique to plants."
+        },
+        {
+          "id": "q19_2",
+          "question": "O₂ produced during photosynthesis is technically a:",
+          "options": ["Food product used for energy", "Raw material that's stored", "Metabolic waste by-product", "Nutrient reabsorbed by roots"],
+          "correct": 2,
+          "difficulty": 2,
+          "explanation": "From the plant's perspective, O₂ is a by-product (waste) of photosynthesis. The plant has no metabolic use for the extra O₂ produced beyond its own respiration needs — the rest is excreted."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "landmark": 5,
+      "title": "Kidney Disorders and Osmoregulation",
+      "subtitle": "Water balance, kidney disease, and dialysis",
+      "difficulty": 3,
+      "estimatedMinutes": 6,
+      "tags": ["excretion", "osmoregulation", "dialysis", "kidney disease"],
+      "keywords": ["osmoregulation", "dialysis", "kidney failure", "ADH", "antidiuretic hormone", "water balance", "renal failure", "transplant"],
+      "content": "Beyond waste removal, kidneys play a critical role in **osmoregulation** — maintaining the correct water and salt balance in the body.\n\n**Osmoregulation**: When body water is low (dehydration), the brain releases **ADH** (Antidiuretic Hormone). ADH makes kidney tubules more permeable to water, so more water is reabsorbed → concentrated, darker urine. When water is abundant, less ADH → more dilute urine. This is why urine colour reflects hydration status.\n\n**Kidney Failure**: Can be acute (sudden) or chronic (gradual). Causes include diabetes, hypertension, infections, and physical damage.\n\n**Dialysis (Artificial Kidney)**: Blood is diverted from the patient's body through a dialysis machine. Blood flows through semi-permeable tubes surrounded by dialysing fluid (similar to plasma in composition). Urea and excess salts diffuse out. Glucose and useful ions remain (the dialysing fluid already contains them).\n\n**Kidney Transplant**: A permanent solution. The patient receives a healthy kidney from a donor. Anti-rejection drugs must be taken lifelong to prevent the immune system from attacking the foreign organ.",
+      "highlights": [
+        {
+          "type": "formula",
+          "label": "Osmoregulation",
+          "text": "Dehydration → Brain detects → ADH released → Tubules more permeable → More water reabsorbed → Concentrated urine\nOverhydration → Less ADH → Less reabsorption → Dilute urine"
+        },
+        {
+          "type": "tip",
+          "label": "Exam Tip",
+          "text": "Dialysis works because the dialysing fluid has NO urea and normal concentrations of glucose and salts. Urea diffuses OUT (high→low). Glucose stays IN (same concentration on both sides). This selective diffusion is the core principle."
+        }
+      ],
+      "diagram": null,
+      "quiz": [
+        {
+          "id": "q20_1",
+          "question": "ADH (Antidiuretic Hormone) causes the kidneys to:",
+          "options": ["Produce more urine", "Reabsorb more water (less urine)", "Filter more blood", "Excrete more glucose"],
+          "correct": 1,
+          "difficulty": 2,
+          "explanation": "ADH makes the collecting ducts and tubules more permeable to water, increasing water reabsorption back into blood — producing smaller volumes of concentrated urine. Released when the body is dehydrated."
+        },
+        {
+          "id": "q20_2",
+          "question": "In dialysis, why doesn't glucose leave the blood into the dialysing fluid?",
+          "options": ["Glucose molecules are too large", "Glucose concentration is the same on both sides", "Glucose is actively pumped back", "The membrane blocks glucose"],
+          "correct": 1,
+          "difficulty": 3,
+          "explanation": "Dialysing fluid already contains glucose at normal blood concentration. Since there's no concentration gradient, glucose has no driving force to diffuse out. Urea, however, is absent from dialysing fluid, so it diffuses out rapidly."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    { "front": "What are life processes?", "back": "Maintenance functions that prevent breakdown of living organisation: nutrition, respiration, transportation, and excretion." },
+    { "front": "Define autotrophic nutrition", "back": "Synthesising organic food from inorganic raw materials (CO₂ + H₂O) using an external energy source (sunlight) via photosynthesis." },
+    { "front": "Photosynthesis equation?", "back": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (chlorophyll + sunlight)" },
+    { "front": "What is ATP?", "back": "Adenosine Triphosphate — energy currency of the cell. Stores energy from respiration, releases it (~30.5 kJ/mol) for all cellular activities." },
+    { "front": "Aerobic respiration equation?", "back": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 36-38 ATP" },
+    { "front": "What causes muscle cramps?", "back": "Build-up of lactic acid from anaerobic respiration when O₂ supply is insufficient during intense exercise." },
+    { "front": "Anaerobic respiration in yeast?", "back": "Glucose → Ethanol + CO₂ + 2 ATP (fermentation). Used in brewing and baking." },
+    { "front": "What is haemoglobin?", "back": "Respiratory pigment in RBCs with high O₂ affinity. Forms oxyhaemoglobin in lungs, releases O₂ at tissues." },
+    { "front": "What is double circulation?", "back": "Blood passes through the heart TWICE per cycle — pulmonary circuit (to lungs) and systemic circuit (to body)." },
+    { "front": "Xylem vs Phloem?", "back": "Xylem: water + minerals, upward only, physical forces. Phloem: food (sucrose), both directions, needs ATP energy." },
+    { "front": "What is transpiration?", "back": "Loss of water vapour from aerial plant parts (mainly stomata). Creates suction that pulls water up through xylem." },
+    { "front": "What is a nephron?", "back": "Structural + functional unit of kidney. Includes glomerulus, Bowman's capsule, and renal tubule. Filters blood to form urine." },
+    { "front": "How much filtrate do kidneys produce daily?", "back": "~180 L/day filtered, but only 1-2 L excreted as urine. ~99% is reabsorbed by tubules." },
+    { "front": "How do plants excrete waste?", "back": "Gases via stomata/lenticels, excess water via transpiration, other wastes stored in vacuoles, as resins/gums, or in shed leaves." },
+    { "front": "Normal blood pressure?", "back": "120/80 mm Hg (120 = systolic during contraction, 80 = diastolic during relaxation)" }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "pq1",
+      "type": "mcq",
+      "marks": 1,
+      "tags": ["excretion"],
+      "question": "The kidneys in human beings are part of the system for:",
+      "options": ["Nutrition", "Respiration", "Excretion", "Transportation"],
+      "correct": 2,
+      "answer": "The kidneys are the primary excretory organs in humans, filtering blood to remove nitrogenous waste products like urea.",
+      "isExamTip": false
+    },
+    {
+      "id": "pq2",
+      "type": "mcq",
+      "marks": 1,
+      "tags": ["transportation", "plants"],
+      "question": "The xylem in plants is responsible for transport of:",
+      "options": ["Water only", "Food (sugars)", "Water and minerals", "Hormones"],
+      "correct": 2,
+      "answer": "Xylem transports BOTH water and dissolved minerals from roots upward to all parts of the plant.",
+      "isExamTip": false
+    },
+    {
+      "id": "pq3",
+      "type": "mcq",
+      "marks": 1,
+      "tags": ["nutrition", "photosynthesis"],
+      "question": "Autotrophic nutrition requires which of the following?",
+      "options": ["CO₂ only", "Water and chlorophyll only", "Sunlight only", "CO₂, water, chlorophyll, and sunlight"],
+      "correct": 3,
+      "answer": "Autotrophic nutrition (photosynthesis) requires ALL of: CO₂ + water as raw materials, chlorophyll as light-absorbing pigment, and sunlight as energy source.",
+      "isExamTip": false
+    },
+    {
+      "id": "pq4",
+      "type": "mcq",
+      "marks": 1,
+      "tags": ["respiration"],
+      "question": "The breakdown of pyruvate to CO₂, water and energy takes place in the:",
+      "options": ["Cytoplasm", "Mitochondria", "Chloroplast", "Nucleus"],
+      "correct": 1,
+      "answer": "Aerobic breakdown of pyruvate occurs inside the mitochondria, producing CO₂, water, and large amounts of ATP energy.",
+      "isExamTip": false
+    },
+    {
+      "id": "pq5",
+      "type": "short",
+      "marks": 2,
+      "tags": ["nutrition", "digestion"],
+      "question": "What is the role of saliva in the digestion of food?",
+      "answer": "Saliva serves two roles: (1) Salivary amylase enzyme breaks starch into simple sugars — the first step of chemical digestion. (2) Mucus in saliva lubricates food, making it slippery enough to swallow as a bolus.",
+      "isExamTip": false
+    },
+    {
+      "id": "pq6",
+      "type": "short",
+      "marks": 2,
+      "tags": ["nutrition", "digestion"],
+      "question": "How are fats digested in our bodies? Where does this process take place?",
+      "answer": "Fat digestion occurs in the small intestine. Bile juice from the liver emulsifies fats (breaks large globules into tiny droplets). Then lipase from the pancreas breaks these into fatty acids and glycerol, which are absorbed through the lacteal vessels in villi.",
+      "isExamTip": false
+    },
+    {
+      "id": "pq7",
+      "type": "short",
+      "marks": 3,
+      "tags": ["respiration"],
+      "question": "Differentiate between aerobic and anaerobic respiration.",
+      "answer": "Aerobic: requires O₂, occurs in mitochondria, produces CO₂ + H₂O + 36-38 ATP, complete glucose breakdown. Anaerobic: no O₂ needed, occurs in cytoplasm, produces ethanol+CO₂ (yeast) or lactic acid (muscles) + only 2 ATP, incomplete breakdown.",
+      "isExamTip": false
+    },
+    {
+      "id": "pq8",
+      "type": "long",
+      "marks": 5,
+      "tags": ["transportation", "heart"],
+      "question": "Describe double circulation of blood in human beings. Why is it necessary?",
+      "answer": "Double circulation means blood passes through the heart twice per cycle. (1) Pulmonary: deoxygenated blood → right side of heart → lungs → oxygenated. (2) Systemic: oxygenated blood → left side → entire body → deoxygenated → right side.\n\nIt is necessary because: (a) prevents mixing of oxygenated/deoxygenated blood, ensuring maximum O₂ delivery; (b) allows high systemic pressure (from thick-walled left ventricle) for efficient O₂ delivery to all tissues; (c) enables warm-bloodedness by supporting constant metabolic rate.",
+      "isExamTip": false
+    },
+    {
+      "id": "pq9",
+      "type": "long",
+      "marks": 5,
+      "tags": ["transportation", "plants"],
+      "question": "How are water and minerals transported in plants? Explain the role of transpiration.",
+      "answer": "Water transport through xylem: (1) Root cells actively absorb ions, lowering water potential. Water enters by osmosis, building root pressure. (2) This pushes water up into xylem. (3) Transpiration — evaporation of water from leaves through stomata — creates a powerful suction (transpiration pull) that acts like a pump, drawing water up even in tall trees.\n\nRole of transpiration: Creates continuous upward water flow, aids in absorption of water and minerals from soil, helps in temperature regulation of the plant.",
+      "isExamTip": false
+    },
+    {
+      "id": "pq10",
+      "type": "mcq",
+      "marks": 1,
+      "tags": ["excretion", "kidney"],
+      "question": "Which is the structural and functional unit of the kidney?",
+      "options": ["Alveolus", "Nephron", "Glomerulus", "Ureter"],
+      "correct": 1,
+      "answer": "The nephron is the functional unit of the kidney. Each kidney contains ~1 million nephrons, each capable of filtering blood and forming urine independently.",
+      "isExamTip": true
+    },
+    {
+      "id": "pq11",
+      "type": "short",
+      "marks": 2,
+      "tags": ["transportation"],
+      "question": "Compare the structure and function of alveoli and nephrons.",
+      "answer": "Both are functional units with thin walls and rich blood supply. Alveoli: in lungs, site of O₂/CO₂ exchange by diffusion (passive). Nephrons: in kidneys, site of blood filtration under pressure + selective reabsorption (active). Both have very large total surface area from being present in millions, maximising efficiency.",
+      "isExamTip": true
+    },
+    {
+      "id": "pq12",
+      "type": "mcq",
+      "marks": 1,
+      "tags": ["nutrition"],
+      "question": "Why do herbivores have longer small intestines than carnivores?",
+      "options": ["They eat more food", "Cellulose is harder to digest and needs more time", "Their stomachs are smaller", "They don't have HCl"],
+      "correct": 1,
+      "answer": "Cellulose (in plant cell walls) requires much more time and enzyme activity to digest. A longer intestine allows more time for cellulose-digesting bacteria and enzymes to break it down.",
+      "isExamTip": true
+    }
+  ]
+}

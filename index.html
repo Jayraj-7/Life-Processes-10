@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="description" content="Interactive learning platform for Class 10 Biology — Life Processes">
+  <meta name="theme-color" content="#080808">
+  <title>Life Processes · Class 10 Biology</title>
+
+  <!--
+    ═══════════════════════════════════════════════════════════════
+    GITHUB PAGES DEPLOYMENT NOTES
+    ═══════════════════════════════════════════════════════════════
+    • Push ALL files (index.html, app.js, styles.css, components/,
+      data/, .nojekyll) to the repo root — not a subdirectory.
+    • Enable GitHub Pages: Settings → Pages → Branch: main → / (root).
+    • All fetch() and import paths use "./" which resolves relative
+      to index.html's URL on any HTTP server.
+    • DO NOT open index.html via file:// (double-click). ES modules
+      and fetch() are blocked by browsers on file:// for security.
+      Use: python3 -m http.server 8080  then open localhost:8080
+    ═══════════════════════════════════════════════════════════════
+  -->
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Fonts preconnect (loaded inside styles.css @import) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- App boot styles: loading screen + file:// error, hidden once JS runs -->
+  <style>
+    #app-boot-overlay {
+      position: fixed; inset: 0; z-index: 9999;
+      background: #080808;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 16px; font-family: sans-serif;
+      transition: opacity .4s ease;
+    }
+    #app-boot-overlay.hidden { opacity: 0; pointer-events: none; }
+    .boot-spinner {
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 3px solid #242424; border-top-color: #7fff6e;
+      animation: spin .8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .boot-text { color: #606060; font-size: 13px; }
+    .boot-error {
+      display: none; /* shown by JS if module load fails */
+      max-width: 440px; padding: 24px; text-align: center;
+      background: #111; border: 1px solid #2a2a2a; border-radius: 14px;
+    }
+    .boot-error h2 { color: #ff6b6b; font-size: 18px; margin-bottom: 12px; }
+    .boot-error p  { color: #999; font-size: 13px; line-height: 1.7; }
+    .boot-error code {
+      display: inline-block; background: #1a1a1a; border-radius: 4px;
+      padding: 2px 7px; color: #7fff6e; font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+<!--
+  Boot overlay — visible while JS loads, hidden by app.js on success.
+  If JS never loads (file:// protocol, missing file, browser error),
+  the spinner stays and the error panel is revealed by the onerror handler.
+-->
+<div id="app-boot-overlay">
+  <div class="boot-spinner"></div>
+  <div class="boot-text">Loading Life Processes…</div>
+  <div class="boot-error" id="boot-error">
+    <h2>⚠️ Cannot load app</h2>
+    <p>
+      ES modules and <code>fetch()</code> are blocked when you open a file
+      directly in the browser (<code>file://</code> protocol).<br><br>
+      <strong style="color:#f0f0f0">Fix — run a local server:</strong><br><br>
+      <code>python3 -m http.server 8080</code><br>
+      then open <code>http://localhost:8080</code> in your browser.<br><br>
+      On GitHub Pages this works automatically — just push all files and
+      enable Pages in repo Settings → Pages → Branch: main → / (root).
+    </p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     TOPBAR — sticky header with logo, search, and progress icon
+     ═══════════════════════════════════════════════════════════════════ -->
+<header class="topbar">
+  <div class="topbar-left">
+    <!-- Dynamic subject label — set by app.js from JSON -->
+    <div class="topbar-logo"><span id="topbar-subject">bio</span><span class="dot">.</span></div>
+    <div class="topbar-chapter" id="topbar-chapter">Loading…</div>
+  </div>
+
+  <div class="topbar-right">
+    <!-- Search bar (sits in topbar for mobile-friendly quick access) -->
+    <div class="search-wrap">
+      <div class="search-input-row">
+        <span class="search-icon">⌕</span>
+        <input type="search" id="search-input" placeholder="Search concepts…" autocomplete="off" spellcheck="false">
+      </div>
+      <!-- Results dropdown — populated by app.js handleSearch() -->
+      <div id="search-results"></div>
+    </div>
+
+    <!-- Progress shortcut icon -->
+    <button class="icon-btn" onclick="showView('view-progress')" title="View Progress" aria-label="Progress">📊</button>
+  </div>
+</header>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     VIEW: DASHBOARD — chapter hero, quick stats, landmark overview
+     ═══════════════════════════════════════════════════════════════════ -->
+<div id="view-dashboard" class="view active" role="main" aria-label="Dashboard">
+  <div class="container">
+
+    <!-- Chapter hero card -->
+    <div class="hero-card">
+      <div class="hero-label">Chapter 5 · Biology</div>
+      <h1 class="hero-title">Life Processes</h1>
+      <div class="hero-meta">
+        <div class="hero-stat">
+          <div class="hero-stat-num" id="dash-done-count">0</div>
+          <div class="hero-stat-label">Done</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">20</div>
+          <div class="hero-stat-label">Total</div>
+        </div>
+      </div>
+      <!-- Chapter-wide progress bar -->
+      <div class="progress-section">
+        <div class="progress-label">
+          <span>Chapter Progress</span>
+          <span id="dash-pct">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="dash-fill" style="width:0%"></div>
+        </div>
+      </div>
+      <button class="btn-primary" onclick="continueLearning()">▶ Continue Learning</button>
+    </div>
+
+    <!-- Quick stats row: streak / quizzes / bookmarks / accuracy -->
+    <div class="quick-stats">
+      <div class="stat-card">
+        <div class="stat-num" id="qs-streak">1</div>
+        <div class="stat-lbl">Streak 🔥</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="qs-quiz">0</div>
+        <div class="stat-lbl">Correct ✅</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="qs-bookmarks">0</div>
+        <div class="stat-lbl">Saved 🔖</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="qs-accuracy">—</div>
+        <div class="stat-lbl">Accuracy</div>
+      </div>
+    </div>
+
+    <!-- Landmark overview list (rendered by app.js renderDashboard) -->
+    <div class="section-header">
+      <div class="section-title">Landmarks</div>
+      <div class="section-link" onclick="showView('view-learn')">See all →</div>
+    </div>
+    <div class="landmark-list" id="landmark-list">
+      <!-- Populated by JavaScript -->
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     VIEW: LEARN — full concept list grouped by landmark
+     ═══════════════════════════════════════════════════════════════════ -->
+<div id="view-learn" class="view" role="main" aria-label="Learn">
+  <div class="container">
+    <h2 style="font-size:20px;margin-bottom:4px;">All Concepts</h2>
+    <p style="font-size:13px;color:var(--text3);margin-bottom:16px;">Tap any concept to start learning.</p>
+    <!-- Concept list — rendered by app.js renderConceptList() -->
+    <div id="concept-list"></div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     VIEW: CONCEPT — individual concept learning page
+     The ConceptViewer component renders everything inside #concept-mount.
+     This view has its own sticky nav (rendered inside the component).
+     ═══════════════════════════════════════════════════════════════════ -->
+<div id="view-concept" class="view" role="main" aria-label="Concept">
+  <!-- ConceptViewer.render() fills this container entirely -->
+  <div id="concept-mount"></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     VIEW: PRACTICE — practice questions with filter tabs
+     ═══════════════════════════════════════════════════════════════════ -->
+<div id="view-practice" class="view" role="main" aria-label="Practice">
+  <div class="container">
+    <h2 style="font-size:20px;margin-bottom:14px;">Practice Questions</h2>
+
+    <!-- Filter chips: All / MCQ / Short / Long / Exam Tips / Retry (adaptive) -->
+    <div class="practice-filters" role="tablist">
+      <button class="filter-btn active" data-filter="all"   role="tab">All</button>
+      <button class="filter-btn"        data-filter="mcq"   role="tab">MCQ</button>
+      <button class="filter-btn"        data-filter="short" role="tab">Short Ans</button>
+      <button class="filter-btn"        data-filter="long"  role="tab">Long Ans</button>
+      <button class="filter-btn"        data-filter="exam"  role="tab">⭐ Exam Tips</button>
+      <button class="filter-btn"        data-filter="retry" role="tab">🔁 Retry Queue</button>
+    </div>
+
+    <!-- Question list — rendered by app.js renderPractice() -->
+    <div id="pq-list"></div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     VIEW: REVISION — flashcards, summary, formulas
+     ═══════════════════════════════════════════════════════════════════ -->
+<div id="view-revision" class="view" role="main" aria-label="Revision">
+  <div class="container">
+    <h2 style="font-size:20px;margin-bottom:14px;">Quick Revision</h2>
+
+    <!-- Three revision mode cards -->
+    <div class="revision-grid">
+      <div class="rev-card" id="btn-flashcards">
+        <div class="rev-card-icon">🃏</div>
+        <div class="rev-card-title">Flashcards</div>
+        <div class="rev-card-sub">Key terms & definitions</div>
+      </div>
+      <div class="rev-card" id="btn-summary">
+        <div class="rev-card-icon">📋</div>
+        <div class="rev-card-title">Summary</div>
+        <div class="rev-card-sub">Chapter at a glance</div>
+      </div>
+      <div class="rev-card" id="btn-formulas">
+        <div class="rev-card-icon">🧪</div>
+        <div class="rev-card-title">Formulas</div>
+        <div class="rev-card-sub">Key reactions & equations</div>
+      </div>
+    </div>
+
+    <!-- Revision content area — populated by renderFlashcards/Summary/Formulas -->
+    <div id="revision-content"></div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     VIEW: AI CHAT — real AI tutor powered by Anthropic Claude API
+     ═══════════════════════════════════════════════════════════════════ -->
+<div id="view-chat" class="view" role="main" aria-label="AI Tutor">
+  <div class="chat-container">
+
+    <!-- Message thread -->
+    <div class="chat-messages" id="chat-messages" role="log" aria-live="polite">
+      <!-- Welcome message (static, shown on first load) -->
+      <div class="chat-msg ai">
+        <div class="msg-bubble">
+          👋 Hi! I'm your <strong>AI Biology Tutor</strong> for Life Processes.<br><br>
+          Ask me anything — doubts, step-by-step explanations, formula help, or exam tips. I'm powered by Claude AI and I know this chapter inside out!
+        </div>
+        <div class="msg-meta">Bio Tutor · Now</div>
+      </div>
+    </div>
+
+    <!-- Input area: quick-prompt chips + textarea + send button -->
+    <div class="chat-input-area">
+      <!-- Quick-prompt shortcuts -->
+      <div class="quick-prompts">
+        <div class="quick-prompt" data-prompt="What is photosynthesis?">What is photosynthesis?</div>
+        <div class="quick-prompt" data-prompt="Explain aerobic respiration">Aerobic respiration</div>
+        <div class="quick-prompt" data-prompt="How does the human heart work?">How heart works?</div>
+        <div class="quick-prompt" data-prompt="What are nephrons?">What are nephrons?</div>
+        <div class="quick-prompt" data-prompt="Difference between xylem and phloem">Xylem vs Phloem</div>
+        <div class="quick-prompt" data-prompt="Why do we get muscle cramps?">Muscle cramps?</div>
+      </div>
+
+      <!-- Message input row -->
+      <div class="chat-input-row">
+        <textarea
+          id="chat-input"
+          class="chat-input"
+          placeholder="Ask a doubt about Life Processes…"
+          rows="1"
+          aria-label="Type your question"
+        ></textarea>
+        <button class="chat-send" id="btn-chat-send" aria-label="Send message">➤</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     VIEW: PROGRESS — circular progress ring + landmark milestones
+     ═══════════════════════════════════════════════════════════════════ -->
+<div id="view-progress" class="view" role="main" aria-label="Progress">
+  <div class="container">
+    <h2 style="font-size:20px;margin-bottom:14px;">My Progress</h2>
+
+    <!-- Circular progress overview -->
+    <div class="progress-overview">
+      <div class="circle-progress">
+        <svg viewBox="0 0 100 100" width="110" height="110" aria-hidden="true">
+          <circle class="circle-bg"   cx="50" cy="50" r="42"/>
+          <circle class="circle-fill" id="circle-fill" cx="50" cy="50" r="42"
+            stroke-dasharray="264" stroke-dashoffset="264"/>
+        </svg>
+        <div class="circle-label" id="circle-pct" aria-label="Completion percentage">0%</div>
+      </div>
+      <div id="prog-summary" style="font-size:16px;font-weight:600;margin-bottom:4px;">Just getting started!</div>
+    </div>
+
+    <!-- Quick quiz stats row -->
+    <div class="prog-stats-row">
+      <div class="stat-card">
+        <div class="stat-num" id="prog-quiz-correct">0</div>
+        <div class="stat-lbl">Correct</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="prog-quiz-accuracy">—</div>
+        <div class="stat-lbl">Accuracy</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="prog-retry-count">0</div>
+        <div class="stat-lbl">To Retry</div>
+      </div>
+    </div>
+
+    <!-- Landmark milestone bars -->
+    <div class="section-header" style="margin-bottom:12px">
+      <div class="section-title">Landmark Progress</div>
+    </div>
+    <div class="milestone-list" id="milestone-list">
+      <!-- Rendered by app.js renderProgressView() -->
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     LANDMARK MODAL — bottom sheet with concept list for a landmark
+     ═══════════════════════════════════════════════════════════════════ -->
+<div class="modal-overlay" id="lm-modal" onclick="closeLMModal(event)" role="dialog" aria-modal="true">
+  <div class="modal-sheet">
+    <div class="modal-handle" aria-hidden="true"></div>
+    <!-- Content rendered by app.js openLandmarkModal() -->
+    <div id="lm-modal-content"></div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     COMPLETION OVERLAY — celebration screen after concept/landmark done
+     ═══════════════════════════════════════════════════════════════════ -->
+<div class="completion-overlay" id="completion-overlay" role="alertdialog" aria-modal="true">
+  <div class="completion-card">
+    <div id="comp-emoji" class="completion-emoji">🎉</div>
+    <h2 class="completion-title" id="comp-title">Concept Mastered!</h2>
+    <p class="completion-sub"   id="comp-sub">Keep going!</p>
+    <button class="btn-primary" onclick="closeCompletion()">Continue →</button>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     BOTTOM NAVIGATION — persistent tab bar
+     Each button uses data-view to identify its target view.
+     Active state managed by app.js showView().
+     ═══════════════════════════════════════════════════════════════════ -->
+<nav class="bottom-nav" role="navigation" aria-label="Main navigation">
+  <button class="nav-item active" data-view="view-dashboard" aria-label="Home">
+    <span class="nav-icon" aria-hidden="true">🏠</span>Home
+  </button>
+  <button class="nav-item" data-view="view-learn" aria-label="Learn">
+    <span class="nav-icon" aria-hidden="true">📖</span>Learn
+  </button>
+  <button class="nav-item" data-view="view-practice" aria-label="Practice">
+    <span class="nav-icon" aria-hidden="true">✏️</span>Practice
+  </button>
+  <button class="nav-item" data-view="view-revision" aria-label="Revision">
+    <span class="nav-icon" aria-hidden="true">🔄</span>Revise
+  </button>
+  <button class="nav-item" data-view="view-chat" aria-label="AI Tutor">
+    <span class="nav-icon" aria-hidden="true">🤖</span>AI Tutor
+  </button>
+</nav>
+
+
+<!--
+  ═══════════════════════════════════════════════════════════════════
+  SCRIPT — ES Module entry point
+  ─────────────────────────────────────────────────────────────────
+  type="module" automatically:
+    • Defers execution until HTML is fully parsed (no need for defer attr)
+    • Gives the script its own scope (no global pollution)
+    • Enables import/export between component files
+
+  The onerror handler fires if the module itself fails to load
+  (e.g. file not found, file:// protocol, network error).
+  app.js handles its own internal errors and shows them inside the page.
+  ═══════════════════════════════════════════════════════════════════
+-->
+<script type="module" src="app.js" onerror="
+  document.querySelector('.boot-spinner').style.display = 'none';
+  document.querySelector('.boot-text').style.display   = 'none';
+  document.getElementById('boot-error').style.display  = 'block';
+"></script>
+
+</body>
+</html>
